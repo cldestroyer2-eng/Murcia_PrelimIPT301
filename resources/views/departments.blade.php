@@ -13,9 +13,9 @@
     <a href="{{ route('courses') }}">Courses</a>
     <a href="{{ route('department') }}">Dept</a>
 
-    <h1>THIS is the HEADING</h1>
+    <h1>THIS is the Department</h1>
 
-       <h1>Clarke David Murcia, BSIT 3. SECTION 1</h1>
-    <p>Ako kay pinaka gwapo nga cute</p>
+        <h2>Clarke David Murcia, BSIT 3. SECTION 1</h2>
+    <p>Ako kay pinaka ka cute</p>
 </body>
 </html>
